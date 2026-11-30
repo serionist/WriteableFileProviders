@@ -4,9 +4,9 @@
     "net10.0": {
       "Box.V2.Core": {
         "type": "Direct",
-        "requested": "[10.19.0, )",
-        "resolved": "10.19.0",
-        "contentHash": "1nHdvUsYG3uAHdgQp3t6GJeV85ruujRvTF162NzvgPZcbxy8VxliX704fCZeF114ZX+P5WX5Xx4pzgSSOXDNbw==",
+        "requested": "[10.21.0, )",
+        "resolved": "10.21.0",
+        "contentHash": "IKg/eJdlMeiZyqj2IPKoQ89jT+HIFR+g57W6LYqfDLTxZh0EWy8cMsqCxnTijKf/0cGB+E/xkF7oFQSJbPro9w==",
         "dependencies": {
           "BouncyCastle.Cryptography": "2.6.1",
           "Microsoft.Extensions.DependencyInjection": "8.0.1",

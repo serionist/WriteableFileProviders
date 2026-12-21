@@ -9,6 +9,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Testcontainers" />
     <PackageReference Include="Testcontainers.FakeGcsServer" />
   </ItemGroup>
 

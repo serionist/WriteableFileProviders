@@ -13,9 +13,9 @@
       },
       "Microsoft.Graph": {
         "type": "Direct",
-        "requested": "[6.8.0, )",
-        "resolved": "6.8.0",
-        "contentHash": "CBU0bRVkiYy8TLiGmGbIUTENCfPnXF+59FCZKCOATS+uN4RmoH350/2chiZheaWUWk22v7rOoWZaJWW4Qtbn7Q==",
+        "requested": "[6.13.0, )",
+        "resolved": "6.13.0",
+        "contentHash": "2e1M6dS5Zp8A5ksqN5ASPXsZUIBkoCiVrhq98TJXRKKYs7+AwNa+8ZYhxYCNiaQcDVDsVWMTYgLDaSJQPMDoIg==",
         "dependencies": {
           "Microsoft.Graph.Core": "4.0.1"
         }
